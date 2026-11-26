@@ -1,8 +1,8 @@
 site_name: Bridge Grades Documentation
 site_description: Technical documentation for the Bridge Grades pipeline — how the bipartisanship score and letter grade for the 119th U.S. Congress are computed.
-site_url: https://C4rb00.github.io/Bridge-Grades-Documentation/
-repo_name: C4rb00/Bridge-Grades-Documentation
-repo_url: https://github.com/C4rb00/Bridge-Grades-Documentation
+site_url: https://bridgegrades.github.io/Bridge-Grades-Documentation/
+repo_name: BridgeGrades/Bridge-Grades-Documentation
+repo_url: https://github.com/BridgeGrades/Bridge-Grades-Documentation
 edit_uri: edit/main/docs/
 
 extra_css:
